@@ -1,0 +1,909 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_01",
+      "name": "Xiyimo Baloyi",
+      "email": "xiyimo@africanideas.co.za",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "role": "super_admin",
+      "status": "online",
+      "department": "Executive Support",
+      "active_conversations": 4,
+      "resolved_conversations": 142,
+      "avg_response_time_sec": 110,
+      "avg_resolution_time_min": 14,
+      "customer_rating": 4.9,
+      "last_seen_at": "2026-08-18T12:28:24.702Z",
+      "created_at": "2024-01-10T08:00:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "usr_mgr_01",
+      "name": "Thabo Dlamini",
+      "email": "thabo@africanideas.co.za",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "role": "support_manager",
+      "status": "online",
+      "department": "Technical Operations",
+      "active_conversations": 8,
+      "resolved_conversations": 310,
+      "avg_response_time_sec": 140,
+      "avg_resolution_time_min": 18,
+      "customer_rating": 4.8,
+      "last_seen_at": "2026-08-18T12:28:24.704Z",
+      "created_at": "2024-01-15T09:00:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "usr_agt_01",
+      "name": "Sipho Ndlovu",
+      "email": "sipho@africanideas.co.za",
+      "avatar_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "role": "support_agent",
+      "status": "online",
+      "department": "Customer Care & WhatsApp",
+      "active_conversations": 12,
+      "resolved_conversations": 254,
+      "avg_response_time_sec": 95,
+      "avg_resolution_time_min": 12,
+      "customer_rating": 4.9,
+      "last_seen_at": "2026-08-18T12:28:24.704Z",
+      "created_at": "2024-02-01T08:30:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "usr_agt_02",
+      "name": "Nomvula Khumalo",
+      "email": "nomvula@africanideas.co.za",
+      "avatar_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+      "role": "support_agent",
+      "status": "away",
+      "department": "Billing & Subscriptions",
+      "active_conversations": 7,
+      "resolved_conversations": 189,
+      "avg_response_time_sec": 160,
+      "avg_resolution_time_min": 22,
+      "customer_rating": 4.7,
+      "last_seen_at": "2026-08-18T12:28:24.704Z",
+      "created_at": "2024-02-15T08:30:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "usr_agt_03",
+      "name": "Kagiso Mthembu",
+      "email": "kagiso@africanideas.co.za",
+      "avatar_url": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=150&auto=format&fit=crop&q=80",
+      "role": "support_agent",
+      "status": "busy",
+      "department": "Integration & API Support",
+      "active_conversations": 5,
+      "resolved_conversations": 98,
+      "avg_response_time_sec": 210,
+      "avg_resolution_time_min": 35,
+      "customer_rating": 4.6,
+      "last_seen_at": "2026-08-18T12:28:24.704Z",
+      "created_at": "2024-03-01T09:00:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "cnt_1787057006850_9i79",
+      "name": "xiyimo baloyi",
+      "phone": "0815571862",
+      "email": "xiyimobaloyi@client.africanideas.co.za",
+      "company": "Individual Account",
+      "customer_id": "CUST-9797",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=xiyimo%20baloyi",
+      "tags": [
+        "VIP",
+        "Retail"
+      ],
+      "notes": "",
+      "total_conversations": 1,
+      "open_conversations": 1,
+      "created_at": "2026-08-18T12:43:26.851Z",
+      "updated_at": "2026-08-18T12:43:26.851Z"
+    },
+    {
+      "id": "cnt_01",
+      "name": "Lerato Mokoena",
+      "phone": "+27 82 555 0192",
+      "email": "lerato@mokoenaretail.co.za",
+      "company": "Mokoena Retail Group",
+      "customer_id": "CUST-8492",
+      "avatar_url": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=150&auto=format&fit=crop&q=80",
+      "tags": [
+        "VIP",
+        "Retail",
+        "Priority SLA"
+      ],
+      "assigned_agent_id": "usr_agt_01",
+      "notes": "Key retail account with 14 outlets across Gauteng. Highly responsive via WhatsApp.",
+      "total_conversations": 10,
+      "open_conversations": 3,
+      "created_at": "2024-01-20T10:00:00.000Z",
+      "updated_at": "2026-08-18T12:37:29.567Z"
+    },
+    {
+      "id": "cnt_02",
+      "name": "David Mwangi",
+      "phone": "+254 712 345678",
+      "email": "david.mwangi@nairobitech.ke",
+      "company": "Nairobi Tech Hub",
+      "customer_id": "CUST-7210",
+      "avatar_url": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&auto=format&fit=crop&q=80",
+      "tags": [
+        "Enterprise",
+        "East Africa",
+        "API Partner"
+      ],
+      "assigned_agent_id": "usr_agt_03",
+      "notes": "Integrating our WhatsApp Cloud webhook into their logistics ERP.",
+      "total_conversations": 5,
+      "open_conversations": 1,
+      "created_at": "2024-02-05T14:20:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "cnt_03",
+      "name": "Amara Okafor",
+      "phone": "+234 802 345 6789",
+      "email": "amara@lagospay.ng",
+      "company": "Lagos Pay Africa",
+      "customer_id": "CUST-9143",
+      "avatar_url": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?w=150&auto=format&fit=crop&q=80",
+      "tags": [
+        "FinTech",
+        "High Value"
+      ],
+      "assigned_agent_id": "usr_agt_02",
+      "notes": "Inquiring about multi-currency payment receipts broadcast system.",
+      "total_conversations": 4,
+      "open_conversations": 1,
+      "created_at": "2024-02-18T11:15:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "cnt_04",
+      "name": "Zanele Sithole",
+      "phone": "+27 83 444 8899",
+      "email": "zanele@afrilogistics.co.za",
+      "company": "AfriLogistics Southern Africa",
+      "customer_id": "CUST-6320",
+      "avatar_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
+      "tags": [
+        "Logistics",
+        "Fleet Support"
+      ],
+      "assigned_agent_id": "usr_agt_01",
+      "notes": "Driver dispatch dispatching notifications via WhatsApp Business API.",
+      "total_conversations": 6,
+      "open_conversations": 1,
+      "created_at": "2024-03-01T08:45:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    },
+    {
+      "id": "cnt_05",
+      "name": "Kabelo Motsepe",
+      "phone": "+27 84 999 1122",
+      "email": "kabelo@joburgsolar.co.za",
+      "company": "Joburg Solar Solutions",
+      "customer_id": "CUST-5011",
+      "avatar_url": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=150&auto=format&fit=crop&q=80",
+      "tags": [
+        "CleanTech",
+        "SLA Standard"
+      ],
+      "assigned_agent_id": "usr_mgr_01",
+      "notes": "Needs billing statement breakdown for Q3 maintenance package.",
+      "total_conversations": 3,
+      "open_conversations": 0,
+      "created_at": "2024-03-12T16:10:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.704Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv_1787057039737_qgt2",
+      "contact_id": "cnt_1787057006850_9i79",
+      "assigned_agent_id": "usr_admin_01",
+      "status": "new",
+      "priority": "medium",
+      "category": "General Enquiry",
+      "channel": "whatsapp",
+      "subject": "account review",
+      "last_message_content": "hi",
+      "last_message_at": "2026-08-18T12:43:59.737Z",
+      "unread_count": 0,
+      "tags": [
+        "Direct Outbound"
+      ],
+      "created_at": "2026-08-18T12:43:59.737Z",
+      "updated_at": "2026-08-18T12:43:59.737Z"
+    },
+    {
+      "id": "conv_01",
+      "contact_id": "cnt_01",
+      "assigned_agent_id": "usr_agt_01",
+      "status": "open",
+      "priority": "high",
+      "category": "Orders",
+      "channel": "whatsapp",
+      "subject": "Order #ORD-9921 Tracking & Delivery Status Query",
+      "last_message_content": "Hello African Ideas Support! Customer confirmed receipt of package #ORD-9921.",
+      "last_message_at": "2026-08-18T12:37:29.569Z",
+      "unread_count": 0,
+      "first_response_at": "2026-08-18T11:53:24.705Z",
+      "tags": [
+        "Order Tracking",
+        "Retail Delivery"
+      ],
+      "created_at": "2026-08-18T11:43:24.705Z",
+      "updated_at": "2026-08-18T12:37:29.569Z"
+    },
+    {
+      "id": "conv_02",
+      "contact_id": "cnt_02",
+      "assigned_agent_id": "usr_agt_03",
+      "status": "new",
+      "priority": "urgent",
+      "category": "Technical Support",
+      "channel": "whatsapp",
+      "subject": "Webhook endpoint returning 401 unauthorized on WhatsApp Cloud API callback",
+      "last_message_content": "Hi team, our server received an authentication error when registering the callback URL. Can you check?",
+      "last_message_at": "2026-08-18T12:16:24.705Z",
+      "unread_count": 0,
+      "tags": [
+        "API Bug",
+        "Webhook",
+        "Urgent SLA"
+      ],
+      "created_at": "2026-08-18T12:16:24.705Z",
+      "updated_at": "2026-08-18T12:16:24.705Z"
+    },
+    {
+      "id": "conv_03",
+      "contact_id": "cnt_03",
+      "assigned_agent_id": "usr_agt_02",
+      "status": "pending",
+      "priority": "medium",
+      "category": "Billing",
+      "channel": "whatsapp",
+      "subject": "Invoice request for Annual Enterprise WhatsApp Plan",
+      "last_message_content": "We sent the updated quote to your finance team. Waiting on approval.",
+      "last_message_at": "2026-08-18T11:48:24.705Z",
+      "unread_count": 0,
+      "first_response_at": "2026-08-18T11:18:24.705Z",
+      "tags": [
+        "Invoice",
+        "Enterprise Contract"
+      ],
+      "created_at": "2026-08-18T10:58:24.705Z",
+      "updated_at": "2026-08-18T11:48:24.705Z"
+    },
+    {
+      "id": "conv_04",
+      "contact_id": "cnt_04",
+      "assigned_agent_id": "usr_agt_01",
+      "status": "escalated",
+      "priority": "urgent",
+      "category": "Complaint",
+      "channel": "whatsapp",
+      "subject": "High priority SLA breach on morning broadcast delivery",
+      "last_message_content": "Escalated to Xiyimo Baloyi for SLA compliance review and post-mortem.",
+      "last_message_at": "2026-08-18T11:23:24.705Z",
+      "unread_count": 0,
+      "first_response_at": "2026-08-18T10:38:24.705Z",
+      "tags": [
+        "Escalated",
+        "Management Review",
+        "SLA Critical"
+      ],
+      "created_at": "2026-08-18T10:28:24.705Z",
+      "updated_at": "2026-08-18T11:23:24.705Z"
+    },
+    {
+      "id": "conv_05",
+      "contact_id": "cnt_05",
+      "assigned_agent_id": "usr_mgr_01",
+      "status": "resolved",
+      "priority": "low",
+      "category": "General Enquiry",
+      "channel": "whatsapp",
+      "subject": "Solar system monitoring integration info",
+      "last_message_content": "Thank you Thabo, all sorted! Have a wonderful week.",
+      "last_message_at": "2026-08-18T08:28:24.705Z",
+      "unread_count": 0,
+      "first_response_at": "2026-08-18T07:28:24.705Z",
+      "resolved_at": "2026-08-18T08:38:24.705Z",
+      "tags": [
+        "General",
+        "Resolved"
+      ],
+      "created_at": "2026-08-18T06:28:24.705Z",
+      "updated_at": "2026-08-18T08:38:24.705Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_01_01",
+      "conversation_id": "conv_01",
+      "contact_id": "cnt_01",
+      "sender_type": "customer",
+      "sender_name": "Lerato Mokoena",
+      "message_type": "text",
+      "content": "Hi African Ideas Support, I need urgent help with my order #ORD-9921 status.",
+      "whatsapp_message_id": "wamid.HBgLMjc4MjU1NTAxOTIVAgASGBQzQjE3NzcyRjYwMUIzMzRDQjA5NwA=",
+      "delivery_status": "read",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T11:43:24.705Z"
+    },
+    {
+      "id": "msg_01_02",
+      "conversation_id": "conv_01",
+      "sender_type": "agent",
+      "sender_id": "usr_agt_01",
+      "sender_name": "Sipho Ndlovu",
+      "message_type": "text",
+      "content": "Hi Lerato! Thank you for contacting African Ideas. I am checking the dispatch status for #ORD-9921 right away.",
+      "delivery_status": "read",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T11:53:24.705Z"
+    },
+    {
+      "id": "msg_01_03",
+      "conversation_id": "conv_01",
+      "sender_type": "agent",
+      "sender_id": "usr_agt_01",
+      "sender_name": "Sipho Ndlovu",
+      "message_type": "internal_note",
+      "content": "Checked with Gauteng warehouse manager Jabulani. The shipment was slightly delayed due to morning rain, but is packed and awaiting courier driver pickup.",
+      "delivery_status": "delivered",
+      "is_internal_note": true,
+      "created_at": "2026-08-18T12:08:24.705Z"
+    },
+    {
+      "id": "msg_01_04",
+      "conversation_id": "conv_01",
+      "contact_id": "cnt_01",
+      "sender_type": "customer",
+      "sender_name": "Lerato Mokoena",
+      "message_type": "text",
+      "content": "Perfect, will our stores in Centurion receive it before close of business today?",
+      "whatsapp_message_id": "wamid.HBgLMjc4MjU1NTAxOTIVAgASGBQzQjE3Nzc1RTc4MUIzMzRDQjA5OAA=",
+      "delivery_status": "read",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T12:13:24.705Z"
+    },
+    {
+      "id": "msg_01_05",
+      "conversation_id": "conv_01",
+      "sender_type": "agent",
+      "sender_id": "usr_agt_01",
+      "sender_name": "Sipho Ndlovu",
+      "message_type": "text",
+      "content": "Hi Lerato, I have verified with the courier. Your dispatch is scheduled for 14:30 today, and estimated delivery is 16:15 before store closing.",
+      "delivery_status": "delivered",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T12:23:24.705Z"
+    },
+    {
+      "id": "msg_02_01",
+      "conversation_id": "conv_02",
+      "contact_id": "cnt_02",
+      "sender_type": "customer",
+      "sender_name": "David Mwangi",
+      "message_type": "text",
+      "content": "Hi team, our server received an authentication error when registering the callback URL. Can you check?",
+      "whatsapp_message_id": "wamid.HBgLMjU0NzEyMzQ1Njc4FQAgASGBQzQjE3NzcyRjYwMUIzMzRDQjAwMQ==",
+      "delivery_status": "delivered",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T12:16:24.705Z"
+    },
+    {
+      "id": "msg_02_02",
+      "conversation_id": "conv_02",
+      "contact_id": "cnt_02",
+      "sender_type": "customer",
+      "sender_name": "David Mwangi",
+      "message_type": "text",
+      "content": "Here is the response code: HTTP 401 Unauthorized - Invalid Meta Webhook Verify Token.",
+      "whatsapp_message_id": "wamid.HBgLMjU0NzEyMzQ1Njc4FQAgASGBQzQjE3NzcyRjYwMUIzMzRDQjAwMg==",
+      "delivery_status": "delivered",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T12:18:24.705Z"
+    },
+    {
+      "id": "msg_1787056140780_6053",
+      "conversation_id": "conv_01",
+      "contact_id": "cnt_01",
+      "sender_type": "customer",
+      "sender_name": "Lerato Mokoena",
+      "message_type": "text",
+      "content": "Hi African Ideas! Confirming that the courier just arrived at our Centurion outlet. Thank you for the quick support!",
+      "whatsapp_message_id": "wamid.sim.1787056140777",
+      "delivery_status": "delivered",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T12:29:00.780Z",
+      "delivered_at": "2026-08-18T12:29:00.780Z"
+    },
+    {
+      "id": "msg_1787056649571_fsq1",
+      "conversation_id": "conv_01",
+      "contact_id": "cnt_01",
+      "sender_type": "customer",
+      "sender_name": "Lerato Mokoena",
+      "message_type": "text",
+      "content": "Hello African Ideas Support! Customer confirmed receipt of package #ORD-9921.",
+      "whatsapp_message_id": "wamid.sim.1787056649566",
+      "delivery_status": "delivered",
+      "is_internal_note": false,
+      "created_at": "2026-08-18T12:37:29.571Z",
+      "delivered_at": "2026-08-18T12:37:29.571Z"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "tkt_02",
+      "ticket_number": "TICK-1024",
+      "conversation_id": "conv_02",
+      "contact_id": "cnt_02",
+      "assigned_agent_id": "usr_agt_03",
+      "title": "Webhook 401 Unauthorized on WhatsApp Cloud API callback",
+      "description": "Verify token mismatch during developer registration on Nairobi Tech Hub account.",
+      "category": "Technical Support",
+      "priority": "urgent",
+      "status": "open",
+      "sla_due_at": "2026-08-18T12:53:24.705Z",
+      "is_sla_breached": false,
+      "created_at": "2026-08-18T12:18:24.705Z",
+      "updated_at": "2026-08-18T12:28:24.705Z"
+    },
+    {
+      "id": "tkt_03",
+      "ticket_number": "TICK-1021",
+      "conversation_id": "conv_04",
+      "contact_id": "cnt_04",
+      "assigned_agent_id": "usr_admin_01",
+      "title": "SLA Investigation on Broadcast Delivery Latency",
+      "description": "Fleet notifications delayed by 18 minutes due to Meta API rate-limiting queue spike.",
+      "category": "Complaint",
+      "priority": "urgent",
+      "status": "open",
+      "sla_due_at": "2026-08-18T12:13:24.705Z",
+      "is_sla_breached": true,
+      "created_at": "2026-08-18T10:28:24.705Z",
+      "updated_at": "2026-08-18T12:28:24.705Z"
+    },
+    {
+      "id": "tkt_01",
+      "ticket_number": "TICK-1023",
+      "conversation_id": "conv_01",
+      "contact_id": "cnt_01",
+      "assigned_agent_id": "usr_agt_01",
+      "title": "Order #ORD-9921 Tracking & Delivery Escalation",
+      "description": "Customer requesting same-day expedited dispatch confirmation for 14 retail branches.",
+      "category": "Orders",
+      "priority": "high",
+      "status": "in_progress",
+      "sla_due_at": "2026-08-18T13:58:24.705Z",
+      "is_sla_breached": false,
+      "created_at": "2026-08-18T11:48:24.705Z",
+      "updated_at": "2026-08-18T12:28:24.705Z"
+    }
+  ],
+  "quick_replies": [
+    {
+      "id": "qr_01",
+      "name": "Greeting & Introduction",
+      "shortcut": "greet",
+      "category": "General",
+      "content": "Hi {{customer_name}}, thank you for reaching out to African Ideas Support! My name is {{agent_name}}. How may I assist you today?",
+      "created_by": "Xiyimo Baloyi",
+      "created_at": "2024-01-15T10:00:00.000Z",
+      "updated_at": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "qr_02",
+      "name": "Billing Query Investigation",
+      "shortcut": "billing_help",
+      "category": "Billing",
+      "content": "Hi {{customer_name}}, thank you for contacting African Ideas. Our finance team is reviewing your invoice query for {{company_name}} and will update you shortly under ticket #{{ticket_number}}.",
+      "created_by": "Nomvula Khumalo",
+      "created_at": "2024-01-18T11:30:00.000Z",
+      "updated_at": "2024-01-18T11:30:00.000Z"
+    },
+    {
+      "id": "qr_03",
+      "name": "Technical Support Escalation",
+      "shortcut": "tech_escalate",
+      "category": "Technical Support",
+      "content": "Hello {{customer_name}}, I have escalated your technical issue to our Senior Engineering team. Your reference is #{{ticket_number}}. We are testing the fix now.",
+      "created_by": "Thabo Dlamini",
+      "created_at": "2024-02-01T14:00:00.000Z",
+      "updated_at": "2024-02-01T14:00:00.000Z"
+    },
+    {
+      "id": "qr_04",
+      "name": "WhatsApp Cloud Webhook Guide",
+      "shortcut": "webhook_info",
+      "category": "WhatsApp",
+      "content": "Hi {{customer_name}}, to configure your webhook, please verify that your endpoint accepts GET verification with your verify token, and returns the hub.challenge integer.",
+      "created_by": "Kagiso Mthembu",
+      "created_at": "2024-02-10T16:00:00.000Z",
+      "updated_at": "2024-02-10T16:00:00.000Z"
+    },
+    {
+      "id": "qr_05",
+      "name": "Issue Resolution & Closing",
+      "shortcut": "resolve_close",
+      "category": "General",
+      "content": "Hi {{customer_name}}, glad we could resolve this for you! Please reply to this WhatsApp thread anytime if you need further help. Have a wonderful day!",
+      "created_by": "Sipho Ndlovu",
+      "created_at": "2024-02-15T09:00:00.000Z",
+      "updated_at": "2024-02-15T09:00:00.000Z"
+    }
+  ],
+  "broadcasts": [
+    {
+      "id": "bc_01",
+      "name": "System Maintenance Window Notice",
+      "template_name": "maintenance_update_v2",
+      "target_audience": "All Active Clients (South Africa)",
+      "recipient_count": 245,
+      "sent_count": 245,
+      "delivered_count": 241,
+      "read_count": 218,
+      "failed_count": 4,
+      "status": "completed",
+      "scheduled_at": "2024-03-10T06:00:00.000Z",
+      "created_at": "2024-03-08T14:00:00.000Z"
+    },
+    {
+      "id": "bc_02",
+      "name": "WhatsApp Cloud API 2026 Features Announcement",
+      "template_name": "product_announcement_africa",
+      "target_audience": "Enterprise & FinTech Tags",
+      "recipient_count": 180,
+      "sent_count": 180,
+      "delivered_count": 178,
+      "read_count": 162,
+      "failed_count": 2,
+      "status": "completed",
+      "scheduled_at": "2024-03-15T09:00:00.000Z",
+      "created_at": "2024-03-14T11:30:00.000Z"
+    },
+    {
+      "id": "bc_03",
+      "name": "Quarterly CSAT Survey Campaign",
+      "template_name": "support_feedback_survey",
+      "target_audience": "Recent Support Contacts (Last 30 Days)",
+      "recipient_count": 95,
+      "sent_count": 0,
+      "delivered_count": 0,
+      "read_count": 0,
+      "failed_count": 0,
+      "status": "scheduled",
+      "scheduled_at": "2026-08-19T12:28:24.705Z",
+      "created_at": "2026-08-18T12:28:24.705Z"
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag_01",
+      "name": "VIP",
+      "color": "#dc2626",
+      "description": "Executive high priority customer",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "tag_02",
+      "name": "Retail",
+      "color": "#2563eb",
+      "description": "Retail network client",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "tag_03",
+      "name": "Priority SLA",
+      "color": "#ea580c",
+      "description": "Guaranteed 5 min response SLA",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "tag_04",
+      "name": "FinTech",
+      "color": "#059669",
+      "description": "Financial payments partner",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "tag_05",
+      "name": "Webhook",
+      "color": "#7c3aed",
+      "description": "Technical API integrations",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "tag_06",
+      "name": "Enterprise",
+      "color": "#0891b2",
+      "description": "Large corporate account",
+      "created_at": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1787056649573",
+      "user_id": "usr_agt_01",
+      "type": "new_message",
+      "title": "WhatsApp message from Lerato Mokoena",
+      "message": "Hello African Ideas Support! Customer confirmed receipt of package #ORD-9921.",
+      "link": "/conversations/conv_01",
+      "created_at": "2026-08-18T12:37:29.573Z"
+    },
+    {
+      "id": "notif_1787056140781",
+      "user_id": "usr_agt_01",
+      "type": "new_message",
+      "title": "WhatsApp message from Lerato Mokoena",
+      "message": "Hi African Ideas! Confirming that the courier just arrived at our Centurion o...",
+      "link": "/conversations/conv_01",
+      "created_at": "2026-08-18T12:29:00.781Z"
+    },
+    {
+      "id": "notif_01",
+      "user_id": "usr_agt_03",
+      "type": "new_message",
+      "title": "New WhatsApp Message Received",
+      "message": "David Mwangi (Nairobi Tech Hub) sent 2 messages regarding API webhook 401 error.",
+      "link": "/conversations/conv_02",
+      "created_at": "2026-08-18T12:18:24.705Z"
+    },
+    {
+      "id": "notif_02",
+      "user_id": "usr_agt_01",
+      "type": "assignment",
+      "title": "Conversation Assigned to You",
+      "message": "Conversation #conv_01 with Lerato Mokoena assigned by Xiyimo Baloyi.",
+      "link": "/conversations/conv_01",
+      "created_at": "2026-08-18T11:48:24.705Z"
+    },
+    {
+      "id": "notif_03",
+      "user_id": "usr_admin_01",
+      "type": "sla_breached",
+      "title": "SLA Alert: Ticket TICK-1021 Breached",
+      "message": "Resolution SLA has exceeded standard threshold for AfriLogistics Southern Africa.",
+      "link": "/tickets",
+      "created_at": "2026-08-18T12:13:24.705Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "id": "act_1787057039745_n5nt",
+      "user_name": "Agent",
+      "action": "CREATE_CONVERSATION",
+      "entity_type": "conversation",
+      "entity_id": "conv_1787057039737_qgt2",
+      "description": "Created new conversation with xiyimo baloyi",
+      "created_at": "2026-08-18T12:43:59.745Z"
+    },
+    {
+      "id": "act_1787057006854_sza9",
+      "user_name": "Agent",
+      "action": "CREATE_CONTACT",
+      "entity_type": "contact",
+      "entity_id": "cnt_1787057006850_9i79",
+      "description": "Created new contact xiyimo baloyi (0815571862)",
+      "created_at": "2026-08-18T12:43:26.854Z"
+    },
+    {
+      "id": "act_1787056651026_8jjj",
+      "user_name": "SharePoint Integration",
+      "action": "SHAREPOINT_SYNC",
+      "entity_type": "settings",
+      "description": "Successfully backed up and synchronized support snapshot to SharePoint List AfricanIdeas_Support_Data",
+      "created_at": "2026-08-18T12:37:31.026Z"
+    },
+    {
+      "id": "act_1787056649575_n8d1",
+      "user_name": "Lerato Mokoena",
+      "action": "INCOMING_WHATSAPP_MESSAGE",
+      "entity_type": "message",
+      "entity_id": "msg_1787056649571_fsq1",
+      "description": "Received WhatsApp message from Lerato Mokoena (+27 82 555 0192): \"Hello African Ideas Support! Customer confirmed re\"",
+      "metadata": {
+        "conversation_id": "conv_01",
+        "phone": "+27 82 555 0192"
+      },
+      "created_at": "2026-08-18T12:37:29.575Z"
+    },
+    {
+      "id": "act_1787056356619_7fre",
+      "user_name": "SharePoint Integration",
+      "action": "SHAREPOINT_SYNC",
+      "entity_type": "settings",
+      "description": "Successfully backed up and synchronized support snapshot to SharePoint List AfricanIdeas_Support_Data",
+      "created_at": "2026-08-18T12:32:36.619Z"
+    },
+    {
+      "id": "act_1787056140783_pi7f",
+      "user_name": "Lerato Mokoena",
+      "action": "INCOMING_WHATSAPP_MESSAGE",
+      "entity_type": "message",
+      "entity_id": "msg_1787056140780_6053",
+      "description": "Received WhatsApp message from Lerato Mokoena (+27 82 555 0192): \"Hi African Ideas! Confirming that the courier just\"",
+      "metadata": {
+        "conversation_id": "conv_01",
+        "phone": "+27 82 555 0192"
+      },
+      "created_at": "2026-08-18T12:29:00.783Z"
+    },
+    {
+      "id": "act_01",
+      "user_id": "usr_admin_01",
+      "user_name": "Xiyimo Baloyi",
+      "action": "ASSIGN_CONVERSATION",
+      "entity_type": "conversation",
+      "entity_id": "conv_01",
+      "description": "Assigned conversation #conv_01 to Sipho Ndlovu",
+      "metadata": {
+        "previous_agent": "Unassigned",
+        "new_agent": "Sipho Ndlovu"
+      },
+      "created_at": "2026-08-18T11:48:24.705Z"
+    },
+    {
+      "id": "act_02",
+      "user_id": "usr_agt_01",
+      "user_name": "Sipho Ndlovu",
+      "action": "ADD_INTERNAL_NOTE",
+      "entity_type": "message",
+      "entity_id": "conv_01",
+      "description": "Added internal note regarding Gauteng warehouse dispatch confirmation",
+      "created_at": "2026-08-18T12:08:24.705Z"
+    },
+    {
+      "id": "act_03",
+      "user_id": "usr_agt_01",
+      "user_name": "Sipho Ndlovu",
+      "action": "SEND_WHATSAPP_MESSAGE",
+      "entity_type": "message",
+      "entity_id": "conv_01",
+      "description": "Sent WhatsApp reply to Lerato Mokoena regarding order ETA",
+      "created_at": "2026-08-18T12:23:24.705Z"
+    },
+    {
+      "id": "act_04",
+      "user_id": "usr_mgr_01",
+      "user_name": "Thabo Dlamini",
+      "action": "RESOLVE_CONVERSATION",
+      "entity_type": "conversation",
+      "entity_id": "conv_05",
+      "description": "Marked conversation #conv_05 as Resolved",
+      "created_at": "2026-08-18T08:38:24.705Z"
+    },
+    {
+      "id": "act_05",
+      "user_id": "usr_admin_01",
+      "user_name": "Xiyimo Baloyi",
+      "action": "UPDATE_SLA_SETTINGS",
+      "entity_type": "settings",
+      "description": "Updated urgent first response SLA threshold to 2 minutes",
+      "created_at": "2026-08-18T06:28:24.705Z"
+    }
+  ],
+  "whatsapp_accounts": [
+    {
+      "id": "wa_acc_01",
+      "business_account_id": "WABA_928109283746152",
+      "phone_number_id": "PHONE_ID_109283746192837",
+      "display_name": "African Ideas Support Direct",
+      "phone_number": "+27 10 500 9200",
+      "status": "connected",
+      "last_sync_at": "2026-08-18T12:28:24.705Z",
+      "created_at": "2024-01-01T00:00:00.000Z",
+      "updated_at": "2026-08-18T12:28:24.705Z"
+    }
+  ],
+  "whatsapp_templates": [
+    {
+      "id": "tpl_01",
+      "name": "order_status_update",
+      "language": "en_US",
+      "category": "UTILITY",
+      "status": "APPROVED",
+      "header_text": "📦 Order Status Update",
+      "body_text": "Hi {{1}}, your African Ideas order #{{2}} is currently {{3}}. Estimated arrival: {{4}}.",
+      "footer_text": "African Ideas Customer Care",
+      "buttons": [
+        {
+          "type": "QUICK_REPLY",
+          "text": "Track Live"
+        },
+        {
+          "type": "QUICK_REPLY",
+          "text": "Speak to Agent"
+        }
+      ],
+      "example_variables": [
+        "Lerato",
+        "ORD-9921",
+        "Dispatched",
+        "16:15 Today"
+      ],
+      "created_at": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": "tpl_02",
+      "name": "ticket_created_notification",
+      "language": "en_US",
+      "category": "UTILITY",
+      "status": "APPROVED",
+      "header_text": "🎫 Support Ticket Logged",
+      "body_text": "Hi {{1}}, we have opened ticket #{{2}} for your enquiry regarding {{3}}. Your assigned specialist is {{4}}.",
+      "footer_text": "African Ideas Helpdesk",
+      "buttons": [
+        {
+          "type": "QUICK_REPLY",
+          "text": "View Ticket"
+        }
+      ],
+      "example_variables": [
+        "David",
+        "TICK-1024",
+        "Webhook Error",
+        "Kagiso Mthembu"
+      ],
+      "created_at": "2024-01-12T00:00:00.000Z"
+    },
+    {
+      "id": "tpl_03",
+      "name": "system_maintenance_alert",
+      "language": "en_US",
+      "category": "MARKETING",
+      "status": "APPROVED",
+      "header_text": "⚠️ Scheduled Maintenance",
+      "body_text": "Dear {{1}}, African Ideas cloud services will undergo maintenance on {{2}} between {{3}} and {{4}}. No downtime expected on WhatsApp message queues.",
+      "footer_text": "African Ideas Systems Team",
+      "example_variables": [
+        "Partner",
+        "Sunday 23 Aug",
+        "02:00 SAST",
+        "04:00 SAST"
+      ],
+      "created_at": "2024-02-01T00:00:00.000Z"
+    }
+  ],
+  "system_settings": {
+    "company_name": "African Ideas (Pty) Ltd",
+    "logo_url": "https://images.unsplash.com/photo-1572021335469-31706a17aaef?w=100&auto=format&fit=crop&q=80",
+    "support_email": "support@africanideas.co.za",
+    "support_phone": "+27 10 500 9200",
+    "timezone": "Africa/Johannesburg (GMT+2)",
+    "business_hours": {
+      "start": "08:00",
+      "end": "17:00",
+      "work_days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "sla_config": {
+      "urgent_first_response_min": 2,
+      "high_first_response_min": 5,
+      "normal_first_response_min": 15,
+      "urgent_resolution_hours": 2,
+      "high_resolution_hours": 6,
+      "normal_resolution_hours": 24
+    },
+    "assignment_strategy": "round_robin",
+    "after_hours_auto_reply": true,
+    "after_hours_message": "Thank you for messaging African Ideas. Our offices are currently closed. Our team will review your query at 08:00 AM SAST."
+  }
+}
